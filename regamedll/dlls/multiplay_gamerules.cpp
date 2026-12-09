@@ -2832,8 +2832,8 @@ void EXT_FUNC CHalfLifeMultiplay::OnRoundFreezeEnd()
 	// in seconds
 	m_iRoundTimeSecs = m_iRoundTime;
 
-	bool bCTPlayed = false;
-	bool bTPlayed = false;
+	bool bCTPlayed = HasRoundInfinite();
+	bool bTPlayed = HasRoundInfinite();
 
 	if (TheCareerTasks)
 	{
